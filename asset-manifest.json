@@ -1,0 +1,19 @@
+{
+  "files": {
+    "main.css": "/portfolio-website/static/css/main.f8e06f5e.css",
+    "main.js": "/portfolio-website/static/js/main.e595f88d.js",
+    "static/media/love.jpg": "/portfolio-website/static/media/love.ff65ff0b684598410fb6.jpg",
+    "static/media/airbnb.jpg": "/portfolio-website/static/media/airbnb.45700ec104e4c19cb103.jpg",
+    "static/media/project1.jpg": "/portfolio-website/static/media/project1.1f7c7057070045a475c3.jpg",
+    "static/media/calculator.jpg": "/portfolio-website/static/media/calculator.29073d650a9152a518e1.jpg",
+    "static/media/weather.jpg": "/portfolio-website/static/media/weather.a9a6a3f79849d96f69bc.jpg",
+    "static/media/quiz.jpg": "/portfolio-website/static/media/quiz.f43f13dac42ab1f54fc7.jpg",
+    "index.html": "/portfolio-website/index.html",
+    "main.f8e06f5e.css.map": "/portfolio-website/static/css/main.f8e06f5e.css.map",
+    "main.e595f88d.js.map": "/portfolio-website/static/js/main.e595f88d.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f8e06f5e.css",
+    "static/js/main.e595f88d.js"
+  ]
+}
