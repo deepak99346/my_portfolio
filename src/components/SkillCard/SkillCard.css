@@ -1,0 +1,33 @@
+/* .skills-container {
+  padding: 50px 20px;
+  background-color: #fff;
+  text-align: center;
+}
+
+.skills-container h1 {
+  margin-bottom: 40px;
+  font-size: 2rem;
+  color: #222;
+}
+
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+.skill-chip {
+  background-color: #222;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 50px;
+  font-weight: bold;
+  cursor: default;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.skill-chip:hover {
+  transform: scale(1.1);
+  background-color: #ff6600;
+} */

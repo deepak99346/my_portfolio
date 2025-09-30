@@ -1,0 +1,38 @@
+/* Navbar links */
+.navbar-links {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+/* Hamburger menu */
+.hamburger {
+  display: none;
+  cursor: pointer;
+  color: white;
+}
+
+/* Mobile styles */
+@media screen and (max-width: 768px) {
+  .navbar-links {
+    position: fixed;
+    top: 60px;
+    right: -100%;
+    width: 200px;
+    height: 100%;
+    background: #111;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    padding-top: 50px;
+    transition: right 0.3s ease;
+  }
+
+  .navbar-links.active {
+    right: 0;
+  }
+
+  .hamburger {
+    display: block;
+  }
+}

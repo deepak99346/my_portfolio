@@ -1,0 +1,159 @@
+.contact-section {
+  min-height: 100vh;
+  padding: 100px 50px;
+  background: #0a0a23;
+  color: white;
+  text-align: center;
+}
+
+.contact-title {
+  font-size: 3rem;
+  margin-bottom: 10px;
+  background: linear-gradient(90deg, #00dbde, #fc00ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.contact-subtitle {
+  font-size: 1.2rem;
+  margin-bottom: 50px;
+  color: #ccc;
+}
+
+.contact-container {
+  display: flex;
+  gap: 50px;
+  max-width: 1000px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* Contact Form */
+.contact-form {
+  flex: 1;
+  min-width: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 12px 15px;
+  border: none;
+  border-radius: 10px;
+  background: #1a1a2e;
+  color: white;
+  font-size: 1rem;
+  resize: none;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  color: #aaa;
+}
+
+.contact-btn {
+  padding: 12px 20px;
+  background: linear-gradient(90deg, #00dbde, #fc00ff);
+  border: none;
+  border-radius: 30px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.contact-btn:hover {
+  box-shadow: 0 0 15px rgba(252, 0, 255, 0.6);
+}
+
+.status-message {
+  margin-top: 10px;
+  color: #00ff99;
+  font-weight: 500;
+}
+
+/* Contact Info */
+.contact-info {
+  flex: 1;
+  min-width: 250px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.contact-info h3 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+  color: #00dbde;
+}
+
+.contact-info p {
+  font-size: 1rem;
+  color: #ccc;
+}
+
+.contact-info .social-links {
+  display: flex;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.contact-info .social-links a {
+  font-size: 1.5rem;
+  transition: transform 0.2s;
+}
+
+.contact-info .social-links a:hover {
+  transform: scale(1.2);
+  color: #00dbde;
+}
+
+/* Mobile */
+@media screen and (max-width: 768px) {
+  .contact-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+  }
+
+  .contact-info {
+    text-align: center;
+  }
+
+  .contact-info h3,
+  .contact-info p {
+    font-size: 1rem;
+  }
+
+  .contact-info .social-links {
+    justify-content: center;
+  }
+}
+.contact-info p {
+  font-size: 1rem;
+  color: #ccc;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.contact-info .info-icon {
+  color: #00dbde;
+  font-size: 1.2rem;
+}
+
+/* Make email and phone clickable */
+.contact-info a {
+  color: #ccc;
+  transition: color 0.3s;
+}
+
+.contact-info a:hover {
+  color: #00dbde;
+  text-decoration: underline;
+}
